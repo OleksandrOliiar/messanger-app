@@ -6,7 +6,7 @@ A group messaging app that uses Next.js and Pusher.js to enable realtime communi
 
 ## View app
 
-_https://messanger-lovat.vercel.app/_
+_https://messanger-app-rho.vercel.app/_
 
 ## Features
 - Log in, register with different providers
